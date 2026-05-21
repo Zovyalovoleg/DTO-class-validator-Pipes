@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог курсів</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">SkillMarket</div>
+      <nav class="nav-menu">
+        <a href="#categories">Категорії</a>
+        <a href="#products">Продукти</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Каталог курсів</p>
+          <h1>Найкращі курси для вашого професійного росту</h1>
+          <p class="hero-copy">
+            Оберіть курс з фронтенду, дизайну, JavaScript або UX research — всі матеріали
+            підібрані для швидкого старту та впевненого розвитку.
+          </p>
+        </div>
+      </section>
+
+      <section id="categories" class="cards-section">
+        <h2>Категорії курсів</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-image image-frontend">Frontend</div>
+            <div class="card-body">
+              <h3>Frontend Basics</h3>
+              <p>Вивчайте основи HTML, CSS та адаптивного дизайну для створення сучасних інтерфейсів.</p>
+              <div class="card-meta">
+                <span>8 занять</span>
+                <span>Проєкт у портфоліо</span>
+              </div>
+              <div class="card-actions">
+                <button
+                  type="button"
+                  class="primary"
+                  data-title="Frontend Basics"
+                  data-description="Комплексний курс з верстки, адаптивних макетів та сучасних CSS-підходів. Ідеально для початківців, які хочуть швидко будувати реальні інтерфейси."
+                  data-footer="Ціна: $49.99 · Гарантія якості"
+                >
+                  Детальніше
+                </button>
+                <button type="button" class="secondary" data-buy="Frontend Basics">Купити</button>
+              </div>
+            </div>
+          </article>
+          <article class="card accent-yellow">
+            <div class="card-image image-design">Design</div>
+            <div class="card-body">
+              <h3>UI/UX Design</h3>
+              <p>Створюйте інтуїтивні макети з правильними кольорами, типографікою та досвідом користувача.</p>
+              <div class="card-meta">
+                <span>12 занять</span>
+                <span>Онлайн-підтримка</span>
+              </div>
+              <div class="card-actions">
+                <button
+                  type="button"
+                  class="primary"
+                  data-title="UI/UX Design"
+                  data-description="Навчіться будувати дизайн-системи, проводити дослідження та створювати макети з урахуванням поведінки користувача."
+                  data-footer="Ціна: $59.99 · Приємні практичні завдання"
+                >
+                  Детальніше
+                </button>
+                <button type="button" class="secondary" data-buy="UI/UX Design">Купити</button>
+              </div>
+            </div>
+          </article>
+          <article class="card accent-orange">
+            <div class="card-image image-js">JavaScript</div>
+            <div class="card-body">
+              <h3>JavaScript Advanced</h3>
+              <p>Поглибте знання JS, робіть складні додатки та опановуйте сучасні фреймворки.</p>
+              <div class="card-meta">
+                <span>10 занять</span>
+                <span>Практика з API</span>
+              </div>
+              <div class="card-actions">
+                <button
+                  type="button"
+                  class="primary"
+                  data-title="JavaScript Advanced"
+                  data-description="Відкрийте для себе глибоку роботу з JavaScript: асинхронність, патерни програмування та розробка API."
+                  data-footer="Ціна: $69.99 · Кейс-орієнтований підхід"
+                >
+                  Детальніше
+                </button>
+                <button type="button" class="secondary" data-buy="JavaScript Advanced">Купити</button>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-image image-ux">UX Research</div>
+            <div class="card-body">
+              <h3>UX Research</h3>
+              <p>Досліджуйте поведінку користувачів, проводьте тести і приймайте рішення на основі даних.</p>
+              <div class="card-meta">
+                <span>9 занять</span>
+                <span>Кейси з досліджень</span>
+              </div>
+              <div class="card-actions">
+                <button
+                  type="button"
+                  class="primary"
+                  data-title="UX Research"
+                  data-description="Розвивайте навички аналізу користувачів, тестування продуктів і створення обґрунтованих рішень."
+                  data-footer="Ціна: $54.99 · Практичні методи дослідження"
+                >
+                  Детальніше
+                </button>
+                <button type="button" class="secondary" data-buy="UX Research">Купити</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="products" class="forms-section">
+        <div class="forms-wrapper">
+          <div class="form-card">
+            <h2>Створити курс</h2>
+            <form id="createForm" novalidate>
+              <label>
+                Назва курсу
+                <input name="name" type="text" placeholder="Введіть назву курсу" required />
+                <span class="error-message"></span>
+              </label>
+              <label>
+                Опис
+                <textarea name="description" rows="3" placeholder="Короткий опис"></textarea>
+                <span class="error-message"></span>
+              </label>
+              <label>
+                Ціна, $ 
+                <input name="price" type="number" min="1" placeholder="Вартість курсу" required />
+                <span class="error-message"></span>
+              </label>
+              <button type="submit">Створити</button>
+            </form>
+          </div>
+
+          <div class="form-card">
+            <h2>Оновити курс</h2>
+            <form id="updateForm" novalidate>
+              <label>
+                ID курсу
+                <input name="id" type="text" placeholder="Введіть ID курсу" required />
+                <span class="error-message"></span>
+              </label>
+              <label>
+                Нова назва
+                <input name="name" type="text" placeholder="Нова назва" />
+                <span class="error-message"></span>
+              </label>
+              <label>
+                Нова ціна, $ 
+                <input name="price" type="number" min="1" placeholder="Нова ціна" />
+                <span class="error-message"></span>
+              </label>
+              <button type="submit">Оновити</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacts" class="contact-section">
+        <div>
+          <h2>Зв'яжіться з нами</h2>
+          <p>Ми завжди готові допомогти з вибором курсу, індивідуальним навчальним планом або бізнес-рішенням.</p>
+          <div class="contact-grid">
+            <div class="contact-card">
+              <h3>Підтримка</h3>
+              <p>Контактні дані скоро з’являться.</p>
+            </div>
+            <div class="contact-card">
+              <h3>Ми в соціальних мережах</h3>
+              <p><a href="#">Instagram</a></p>
+              <p><a href="#">LinkedIn</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal-overlay" id="detailModal">
+      <div class="modal">
+        <button class="modal-close" id="modalClose">×</button>
+        <div class="modal-content">
+          <h3 id="modalTitle">Курс</h3>
+          <p id="modalDescription"></p>
+          <div class="modal-footer" id="modalFooter"></div>
+          <button type="button" class="primary modal-action" id="modalBuy">Купити курс</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/scripts.js"></script>
+  </body>
+</html>
